@@ -1,4 +1,4 @@
-# PostsAPI
+# ClinicsManagementAPI
 A clinics management API for managing Clinics, Doctors, Specializations, and Appointments Reservations, Built with ASP.NET Core, EF Core, SQL Server, JWT, and Layered Architecture.
 
 ## Features
